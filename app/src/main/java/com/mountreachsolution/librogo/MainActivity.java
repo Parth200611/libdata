@@ -53,7 +53,7 @@ public class MainActivity extends AppCompatActivity {
         executor = ContextCompat.getMainExecutor(this);
 
         // Splash delay
-        new Handler().postDelayed(this::processLoginAndLock, 3000);
+        new Handler().postDelayed(this::processLoginAndLock, 5000);
     }
 
     private void processLoginAndLock() {
